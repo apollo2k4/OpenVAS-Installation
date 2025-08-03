@@ -290,10 +290,12 @@ systemctl enable mosquitto.service
 
 if grep -Fxq "mqtt_server_uri = localhost:1883\ntable_driven_lsc = yes" /etc/openvas/openvas.conf
 then
+echo "All OK"
 else
 cat >> /etc/openvas/openvas.conf <<EOF
 mqtt_server_uri = localhost:1883\ntable_driven_lsc = yes
 EOF
+fi
 
 # Adjusting Permissions
 
