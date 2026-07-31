@@ -235,7 +235,7 @@ cd $SOURCE_DIR/ospd-openvas-$OSPD_OPENVAS_VERSION
 
 mkdir -p $INSTALL_DIR/ospd-openvas
 
-python3 -m pip install --root=$INSTALL_DIR/ospd-openvas --no-warn-script-location .
+python3 -m pip install --upgrade --force-reinstall --root=$INSTALL_DIR/ospd-openvas --no-warn-script-location .
 
 cp -rv $INSTALL_DIR/ospd-openvas/* /
 
@@ -250,7 +250,7 @@ cd $SOURCE_DIR/notus-scanner-$NOTUS_VERSION
 
 mkdir -p $INSTALL_DIR/notus-scanner
 
-python3 -m pip install --root=$INSTALL_DIR/notus-scanner --no-warn-script-location .
+python3 -m pip install --upgrade --force-reinstall --root=$INSTALL_DIR/notus-scanner --no-warn-script-location .
 
 cp -rv $INSTALL_DIR/notus-scanner/* /
 
@@ -258,7 +258,7 @@ cp -rv $INSTALL_DIR/notus-scanner/* /
 
 mkdir -p $INSTALL_DIR/greenbone-feed-sync
 
-python3 -m pip install --root=$INSTALL_DIR/greenbone-feed-sync --no-warn-script-location greenbone-feed-sync
+python3 -m pip install --upgrade --force-reinstall --root=$INSTALL_DIR/greenbone-feed-sync --no-warn-script-location greenbone-feed-sync
 
 cp -rv $INSTALL_DIR/greenbone-feed-sync/* /
 
